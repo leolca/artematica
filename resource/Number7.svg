@@ -1,0 +1,777 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 793.70079 1122.5197"
+   sodipodi:docname="Number7.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath5">
+      <path
+         d="m 578.555,473.75 v 5.996 h 2.996 v -5.996 h -2.996"
+         transform="matrix(0.33333889,0,0,0.16666944,-192.85488,-78.959003)"
+         id="path5" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath6">
+      <path
+         d="m 770.555,473.75 v 5.996 h 5.996 v -5.996 h -5.996"
+         transform="matrix(0.16666944,0,0,0.16666944,-128.42797,-78.959003)"
+         id="path6" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath7">
+      <path
+         d="m 842.555,473.75 v 5.996 h 35.996 v -5.996 h -35.996"
+         transform="matrix(0.02777824,0,0,0.16666944,-23.404696,-78.959003)"
+         id="path7" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath8">
+      <path
+         d="m 938.555,473.75 v 5.996 H 1049.55 V 473.75 H 938.555"
+         transform="matrix(0.00900917,0,0,0.16666944,-8.4556028,-78.959003)"
+         id="path8" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath9">
+      <path
+         d="m 1091.55,473.75 v 5.996 h 36 v -5.996 h -36"
+         transform="matrix(0.02777824,0,0,0.16666944,-30.321339,-78.959003)"
+         id="path9" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath10">
+      <path
+         d="m 1244.55,473.75 v 5.996 h 36 v -5.996 h -36"
+         transform="matrix(0.02777824,0,0,0.16666944,-34.57141,-78.959003)"
+         id="path10" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath11">
+      <path
+         d="m 1298.55,473.75 v 5.996 h 12 v -5.996 h -12"
+         transform="matrix(0.08333472,0,0,0.16666944,-108.2143,-78.959003)"
+         id="path11" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath12">
+      <path
+         d="m 578.555,479.75 v 5.996 h 44.996 v -5.996 h -44.996"
+         transform="matrix(0.02222257,0,0,0.16666944,-12.856978,-79.95902)"
+         id="path12" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath13">
+      <path
+         d="m 731.555,479.75 v 5.996 h 86.996 v -5.996 h -86.996"
+         transform="matrix(0.01149444,0,0,0.16666944,-8.4088135,-79.95902)"
+         id="path13" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath14">
+      <path
+         d="m 824.555,479.75 v 5.996 h 65.996 v -5.996 h -65.996"
+         transform="matrix(0.01515177,0,0,0.16666944,-12.493466,-79.95902)"
+         id="path14" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath15">
+      <path
+         d="m 932.555,479.75 v 5.996 H 1061.55 V 479.75 H 932.555"
+         transform="matrix(0.00775206,0,0,0.16666944,-7.2292206,-79.95902)"
+         id="path15" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath16">
+      <path
+         d="m 1073.55,479.75 v 5.996 h 69 v -5.996 h -69"
+         transform="matrix(0.01449298,0,0,0.16666944,-15.558944,-79.95902)"
+         id="path16" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath17">
+      <path
+         d="m 1154.55,479.75 v 5.996 h 42 v -5.996 h -42"
+         transform="matrix(0.02380992,0,0,0.16666944,-27.489744,-79.95902)"
+         id="path17" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath18">
+      <path
+         d="m 1232.55,479.75 v 5.996 h 54 v -5.996 h -54"
+         transform="matrix(0.01851883,0,0,0.16666944,-22.82538,-79.95902)"
+         id="path18" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath19">
+      <path
+         d="m 1292.55,479.75 v 5.996 h 24 v -5.996 h -24"
+         transform="matrix(0.04166736,0,0,0.16666944,-53.857148,-79.95902)"
+         id="path19" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath20">
+      <path
+         d="m 725.555,485.75 v 5.996 H 896.547 V 485.75 H 725.555"
+         transform="matrix(0.00584806,0,0,0.16666944,-4.2430861,-80.959037)"
+         id="path20" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath21">
+      <path
+         d="m 920.555,485.75 v 5.996 H 1196.55 V 485.75 H 920.555"
+         transform="matrix(0.00362324,0,0,0.16666944,-3.3353925,-80.959037)"
+         id="path21" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath22">
+      <path
+         d="m 1226.55,485.75 v 5.996 h 90 v -5.996 h -90"
+         transform="matrix(0.0111113,0,0,0.16666944,-13.62856,-80.959037)"
+         id="path22" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath23">
+      <path
+         d="m 578.555,485.75 v 11.996 h 50.996 V 485.75 h -50.996"
+         transform="matrix(0.01960815,0,0,0.08333472,-11.344394,-40.479524)"
+         id="path23" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath24">
+      <path
+         d="m 725.555,491.75 v 5.996 h 44.996 v -5.996 h -44.996"
+         transform="matrix(0.02222257,0,0,0.16666944,-16.123695,-81.959053)"
+         id="path24" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath25">
+      <path
+         d="m 776.555,491.75 v 5.996 H 902.547 V 491.75 H 776.555"
+         transform="matrix(0.00793663,0,0,0.16666944,-6.1632327,-81.959053)"
+         id="path25" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath26">
+      <path
+         d="m 914.555,491.75 v 5.996 H 1196.55 V 491.75 H 914.555"
+         transform="matrix(0.00354616,0,0,0.16666944,-3.2431603,-81.959053)"
+         id="path26" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath27">
+      <path
+         d="m 1220.55,491.75 v 5.996 h 96 v -5.996 h -96"
+         transform="matrix(0.01041683,0,0,0.16666944,-12.714261,-81.959053)"
+         id="path27" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath28">
+      <path
+         d="m 581.555,497.75 v 5.996 h 53.996 v -5.996 h -53.996"
+         transform="matrix(0.01851883,0,0,0.16666944,-10.769717,-82.95907)"
+         id="path28" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath29">
+      <path
+         d="m 719.555,497.75 v 5.996 h 50.996 v -5.996 h -50.996"
+         transform="matrix(0.01960815,0,0,0.16666944,-14.109143,-82.95907)"
+         id="path29" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath30">
+      <path
+         d="m 776.555,497.75 v 5.996 H 1196.54 V 497.75 H 776.555"
+         transform="matrix(0.00238099,0,0,0.16666944,-1.8489713,-82.95907)"
+         id="path30" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath31">
+      <path
+         d="m 1214.55,497.75 v 5.996 h 102 v -5.996 h -102"
+         transform="matrix(0.00980411,0,0,0.16666944,-11.907586,-82.95907)"
+         id="path31" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath32">
+      <path
+         d="m 587.555,503.75 v 5.996 h 47.996 v -5.996 h -47.996"
+         transform="matrix(0.02083368,0,0,0.16666944,-12.240933,-83.959087)"
+         id="path32" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath33">
+      <path
+         d="m 719.555,503.75 v 5.996 h 44.996 v -5.996 h -44.996"
+         transform="matrix(0.02222257,0,0,0.16666944,-15.99036,-83.959087)"
+         id="path33" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath34">
+      <path
+         d="m 776.555,503.75 v 5.996 H 1049.55 V 503.75 H 776.555"
+         transform="matrix(0.00366306,0,0,0.16666944,-2.8445655,-83.959087)"
+         id="path34" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath35">
+      <path
+         d="m 1055.55,503.75 v 5.996 h 141 v -5.996 h -141"
+         transform="matrix(0.0070923,0,0,0.16666944,-7.4862764,-83.959087)"
+         id="path35" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath36">
+      <path
+         d="m 1214.55,503.75 v 5.996 h 72 v -5.996 h -72"
+         transform="matrix(0.01388912,0,0,0.16666944,-16.869031,-83.959087)"
+         id="path36" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath37">
+      <path
+         d="m 1292.55,503.75 v 5.996 h 24 v -5.996 h -24"
+         transform="matrix(0.04166736,0,0,0.16666944,-53.857148,-83.959087)"
+         id="path37" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath38">
+      <path
+         d="m 587.555,509.75 v 5.996 H 764.547 V 509.75 H 587.555"
+         transform="matrix(0.00564981,0,0,0.16666944,-3.319576,-84.959103)"
+         id="path38" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath39">
+      <path
+         d="m 776.555,509.75 v 5.996 h 59.996 v -5.996 h -59.996"
+         transform="matrix(0.01666694,0,0,0.16666944,-12.942799,-84.959103)"
+         id="path39" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath40">
+      <path
+         d="m 854.555,509.75 v 5.996 H 1037.55 V 509.75 H 854.555"
+         transform="matrix(0.00546457,0,0,0.16666944,-4.669776,-84.959103)"
+         id="path40" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath41">
+      <path
+         d="m 1055.55,509.75 v 5.996 h 54 v -5.996 h -54"
+         transform="matrix(0.01851883,0,0,0.16666944,-19.547548,-84.959103)"
+         id="path41" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath42">
+      <path
+         d="m 1136.55,509.75 v 5.996 h 60 v -5.996 h -60"
+         transform="matrix(0.01666694,0,0,0.16666944,-18.942816,-84.959103)"
+         id="path42" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath43">
+      <path
+         d="m 1214.55,509.75 v 5.996 h 48 v -5.996 h -48"
+         transform="matrix(0.02083368,0,0,0.16666944,-25.303547,-84.959103)"
+         id="path43" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath44">
+      <path
+         d="m 1274.55,509.75 v 5.996 h 12 v -5.996 h -12"
+         transform="matrix(0.08333472,0,0,0.16666944,-106.21427,-84.959103)"
+         id="path44" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath45">
+      <path
+         d="m 593.555,515.75 v 5.996 H 761.547 V 515.75 H 593.555"
+         transform="matrix(0.00595249,0,0,0.16666944,-3.5331286,-85.95912)"
+         id="path45" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath46">
+      <path
+         d="m 776.555,515.75 v 5.996 h 53.996 v -5.996 h -53.996"
+         transform="matrix(0.01851883,0,0,0.16666944,-14.380888,-85.95912)"
+         id="path46" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath47">
+      <path
+         d="m 1142.55,515.75 v 5.996 h 54 v -5.996 h -54"
+         transform="matrix(0.01851883,0,0,0.16666944,-21.158686,-85.95912)"
+         id="path47" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath48">
+      <path
+         d="m 866.555,515.75 v 11.996 H 1043.55 V 515.75 H 866.555"
+         transform="matrix(0.00564981,0,0,0.08333472,-4.8958739,-42.979565)"
+         id="path48" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath49">
+      <path
+         d="m 593.555,521.75 v 5.996 H 755.547 V 521.75 H 593.555"
+         transform="matrix(0.00617295,0,0,0.16666944,-3.6639876,-86.959137)"
+         id="path49" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath50">
+      <path
+         d="m 599.555,527.75 v 5.996 H 755.547 V 527.75 H 599.555"
+         transform="matrix(0.00641038,0,0,0.16666944,-3.8433752,-87.959153)"
+         id="path50" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath51">
+      <path
+         d="m 605.555,533.75 v 11.996 H 749.547 V 533.75 H 605.555"
+         transform="matrix(0.00694454,0,0,0.08333472,-4.2053015,-44.47959)"
+         id="path51" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath52">
+      <path
+         d="m 611.555,545.75 v 5.996 h 47.996 v -5.996 h -47.996"
+         transform="matrix(0.02083368,0,0,0.16666944,-12.740942,-90.959203)"
+         id="path52" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath53">
+      <path
+         d="m 695.555,545.75 v 5.996 h 47.996 v -5.996 h -47.996"
+         transform="matrix(0.02083368,0,0,0.16666944,-14.490971,-90.959203)"
+         id="path53" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath54">
+      <path
+         d="m 611.555,551.75 v 5.996 h 53.996 v -5.996 h -53.996"
+         transform="matrix(0.01851883,0,0,0.16666944,-11.325281,-91.95922)"
+         id="path54" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath55">
+      <path
+         d="m 689.555,551.75 v 5.996 h 53.996 v -5.996 h -53.996"
+         transform="matrix(0.01851883,0,0,0.16666944,-12.76975,-91.95922)"
+         id="path55" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath56">
+      <path
+         d="m 617.555,557.75 v 5.996 h 47.996 v -5.996 h -47.996"
+         transform="matrix(0.02083368,0,0,0.16666944,-12.865944,-92.959237)"
+         id="path56" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath57">
+      <path
+         d="m 689.555,557.75 v 5.996 h 47.996 v -5.996 h -47.996"
+         transform="matrix(0.02083368,0,0,0.16666944,-14.365969,-92.959237)"
+         id="path57" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath58">
+      <path
+         d="m 872.555,527.75 v 41.996 H 1049.55 V 527.75 H 872.555"
+         transform="matrix(0.00564981,0,0,0.02380992,-4.9297728,-12.565607)"
+         id="path58" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath59">
+      <path
+         d="m 776.555,521.75 v 53.996 h 47.996 V 521.75 h -47.996"
+         transform="matrix(0.02083368,0,0,0.01851883,-16.178499,-9.6621402)"
+         id="path59" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath60">
+      <path
+         d="m 623.555,563.75 v 11.996 h 47.996 V 563.75 h -47.996"
+         transform="matrix(0.02083368,0,0,0.08333472,-12.990946,-46.979632)"
+         id="path60" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath61">
+      <path
+         d="m 683.555,563.75 v 11.996 h 47.996 V 563.75 h -47.996"
+         transform="matrix(0.02083368,0,0,0.08333472,-14.240967,-46.979632)"
+         id="path61" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath62">
+      <path
+         d="m 1148.55,521.75 v 59.996 h 48 V 521.75 h -48"
+         transform="matrix(0.02083368,0,0,0.01666694,-23.928524,-8.6959283)"
+         id="path62" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath63">
+      <path
+         d="m 866.555,569.75 v 11.996 H 1043.55 V 569.75 H 866.555"
+         transform="matrix(0.00564981,0,0,0.08333472,-4.8958739,-47.47964)"
+         id="path63" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath64">
+      <path
+         d="m 776.555,575.75 v 5.996 h 53.996 v -5.996 h -53.996"
+         transform="matrix(0.01851883,0,0,0.16666944,-14.380888,-95.959287)"
+         id="path64" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath65">
+      <path
+         d="m 1055.55,515.75 v 71.996 h 42 V 515.75 h -42"
+         transform="matrix(0.02380992,0,0,0.01388912,-25.132562,-7.1632748)"
+         id="path65" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath66">
+      <path
+         d="m 1214.55,515.75 v 71.996 h 42 V 515.75 h -42"
+         transform="matrix(0.02380992,0,0,0.01388912,-28.918339,-7.1632748)"
+         id="path66" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath67">
+      <path
+         d="m 629.555,575.75 v 11.996 h 95.992 V 575.75 h -95.992"
+         transform="matrix(0.01041683,0,0,0.08333472,-6.5579671,-47.979649)"
+         id="path67" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath68">
+      <path
+         d="m 776.555,581.75 v 5.996 h 59.996 v -5.996 h -59.996"
+         transform="matrix(0.01666694,0,0,0.16666944,-12.942799,-96.959303)"
+         id="path68" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath69">
+      <path
+         d="m 860.555,581.75 v 5.996 H 1037.55 V 581.75 H 860.555"
+         transform="matrix(0.00564981,0,0,0.16666944,-4.8619751,-96.959303)"
+         id="path69" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath70">
+      <path
+         d="m 1148.55,581.75 v 5.996 h 42 v -5.996 h -42"
+         transform="matrix(0.02380992,0,0,0.16666944,-27.346884,-96.959303)"
+         id="path70" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath71">
+      <path
+         d="m 635.555,587.75 v 5.996 h 83.996 v -5.996 h -83.996"
+         transform="matrix(0.01190496,0,0,0.16666944,-7.5662571,-97.95932)"
+         id="path71" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath72">
+      <path
+         d="m 776.555,587.75 v 5.996 H 1037.55 V 587.75 H 776.555"
+         transform="matrix(0.00383148,0,0,0.16666944,-2.9753521,-97.95932)"
+         id="path72" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath73">
+      <path
+         d="m 635.555,593.75 v 5.996 h 77.996 v -5.996 h -77.996"
+         transform="matrix(0.01282073,0,0,0.16666944,-8.1482768,-98.959337)"
+         id="path73" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath74">
+      <path
+         d="m 776.555,593.75 v 5.996 H 1031.55 V 593.75 H 776.555"
+         transform="matrix(0.00392163,0,0,0.16666944,-3.0453615,-98.959337)"
+         id="path74" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath75">
+      <path
+         d="m 641.555,599.75 v 5.996 h 71.996 v -5.996 h -71.996"
+         transform="matrix(0.01388912,0,0,0.16666944,-8.9106346,-99.959353)"
+         id="path75" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath76">
+      <path
+         d="m 776.555,599.75 v 5.996 H 902.547 V 599.75 H 776.555"
+         transform="matrix(0.00793663,0,0,0.16666944,-6.1632327,-99.959353)"
+         id="path76" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath77">
+      <path
+         d="m 914.555,599.75 v 5.996 H 1025.55 V 599.75 H 914.555"
+         transform="matrix(0.00900917,0,0,0.16666944,-8.2393827,-99.959353)"
+         id="path77" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath78">
+      <path
+         d="m 776.555,605.75 v 5.996 H 896.547 V 605.75 H 776.555"
+         transform="matrix(0.00833347,0,0,0.16666944,-6.4713995,-100.95937)"
+         id="path78" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath79">
+      <path
+         d="m 920.555,605.75 v 5.996 h 98.995 v -5.996 h -98.995"
+         transform="matrix(0.01010117,0,0,0.16666944,-9.2986856,-100.95937)"
+         id="path79" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath80">
+      <path
+         d="m 1184.55,587.75 v 29.996 h 102 V 587.75 h -102"
+         transform="matrix(0.00980411,0,0,0.03333389,-11.613463,-19.591877)"
+         id="path80" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath81">
+      <path
+         d="m 647.555,605.75 v 11.996 h 59.996 V 605.75 h -59.996"
+         transform="matrix(0.01666694,0,0,0.08333472,-10.792763,-50.47969)"
+         id="path81" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath82">
+      <path
+         d="m 776.555,611.75 v 5.996 h 41.996 v -5.996 h -41.996"
+         transform="matrix(0.02380992,0,0,0.16666944,-18.489713,-101.95939)"
+         id="path82" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath83">
+      <path
+         d="m 824.555,611.75 v 5.996 h 65.996 v -5.996 h -65.996"
+         transform="matrix(0.01515177,0,0,0.16666944,-12.493466,-101.95939)"
+         id="path83" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath84">
+      <path
+         d="m 932.555,611.75 v 5.996 h 80.995 v -5.996 h -80.995"
+         transform="matrix(0.01234588,0,0,0.16666944,-11.513209,-101.95939)"
+         id="path84" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath85">
+      <path
+         d="m 653.555,617.75 v 5.996 h 41.996 v -5.996 h -41.996"
+         transform="matrix(0.02380992,0,0,0.16666944,-15.561093,-102.9594)"
+         id="path85" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath86">
+      <path
+         d="m 836.555,617.75 v 5.996 h 41.996 v -5.996 h -41.996"
+         transform="matrix(0.02380992,0,0,0.16666944,-19.918308,-102.9594)"
+         id="path86" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath87">
+      <path
+         d="m 938.555,617.75 v 5.996 h 62.995 v -5.996 h -62.995"
+         transform="matrix(0.01587327,0,0,0.16666944,-14.897935,-102.9594)"
+         id="path87" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath88">
+      <path
+         d="m 1190.55,617.75 v 5.996 h 18 v -5.996 h -18"
+         transform="matrix(0.05555648,0,0,0.16666944,-66.142769,-102.9594)"
+         id="path88" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath89">
+      <path
+         d="m 1262.55,617.75 v 5.996 h 24 v -5.996 h -24"
+         transform="matrix(0.04166736,0,0,0.16666944,-52.607127,-102.9594)"
+         id="path89" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath90">
+      <path
+         d="m 953.555,623.75 v 5.996 h 29.996 v -5.996 h -29.996"
+         transform="matrix(0.03333389,0,0,0.16666944,-31.785696,-103.95942)"
+         id="path90" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath91">
+      <path
+         d="m 1214.55,617.75 v 29.996 h 42 V 617.75 h -42"
+         transform="matrix(0.02380992,0,0,0.03333389,-28.918339,-20.591893)"
+         id="path91" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath92">
+      <path
+         d="m 1226.55,647.75 v 5.996 h 30 v -5.996 h -30"
+         transform="matrix(0.03333389,0,0,0.16666944,-40.885681,-107.95949)"
+         id="path92" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath93">
+      <path
+         d="m 1244.55,653.75 v 5.996 h 12 v -5.996 h -12"
+         transform="matrix(0.08333472,0,0,0.16666944,-103.71423,-108.9595)"
+         id="path93" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath94">
+      <path
+         d="m 776.555,617.75 v 56.996 h 47.996 V 617.75 h -47.996"
+         transform="matrix(0.02083368,0,0,0.01754414,-16.178499,-10.837836)"
+         id="path94" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.77840909"
+     inkscape:cx="407.88321"
+     inkscape:cy="630.77372"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       inkscape:label="1"
+       id="page1"
+       width="793.70074"
+       height="1122.5198"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <g
+     id="g1"
+     inkscape:groupmode="layer"
+     inkscape:label="1">
+    <path
+       id="path2"
+       d="M 630.0443,982.37586 H 142.56814 V 790.11346 H 251.7227 c 58.2992,-173.656 150.0896,-333.6672 275.3696,-480.0352 H 226.9147 v 116.5984 H 59.46126 V 140.14386 H 734.2395 v 161.2512 c -122.8,202.1872 -194.7424,364.6784 -214.5904,488.7184 h 110.3952 z"
+       style="fill:#e6e6e6;stroke:#231f20;stroke-width:2.64566;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:2.6131;stroke-dasharray:15.874, 15.874;stroke-dashoffset:0;stroke-opacity:1" />
+  </g>
+</svg>
